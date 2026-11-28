@@ -1,1 +1,1 @@
-Project Highlight: This full-stack application demonstrates modern web development practices. It features asynchronous state management, API integration for AI processing, and a scalable architecture designed for high performance. Contributions and feedback are welcome!
+Project Highlight: This full-stack application demonstrates modern web development practices. It features asynchronous state management, API integration for AI processing, and a scalable architecture designed for high performance. Contributions and feedback are welcome!  
